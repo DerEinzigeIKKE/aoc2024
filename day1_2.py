@@ -1,6 +1,6 @@
 INPUTADRESS = "inputs\\day1.txt"
 #TESTGOAL = 1222801 #Level 1 Goal
-TESTGOAL = 0 #Level 2 Goal
+TESTGOAL = 22545250 #Level 2 Goal
 #INPUTADRESS = "inputs\\day1_test.txt"
 #TESTGOAL = 11 #Level 1 Testgoal
 #TESTGOAL = 31 #Level 2 Goal
